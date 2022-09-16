@@ -5,3 +5,7 @@ This is how I document my learning journey.
 How to create a GitHub account
 How to create a repository
 How to use GitHub Wiki
+
+
+|coumn 1|column 2|column 3
+|---|---|---
