@@ -7,5 +7,7 @@ How to create a repository
 How to use GitHub Wiki
 
 
+![This is a meme](https://github.com/AmaraUjumadu/Becoming-A-Tech-Writer---Amara/blob/main/FB_IMG_1660303356002.jpg)
+
 |coumn 1|column 2|column 3
 |---|---|---
