@@ -1,5 +1,9 @@
 Welcome to the Becoming-A-Tech-Writer---Amara wiki!
 # Tech Writing Portfolio
+# Table of Contents
+1. [Tech Writing Portfolio](#Title-of-my-document)
+2. [Things I have Learned so far](#my-topic-subtitle)
+
 This is how I document my learning journey. 
 ## Things I have learned so far
 How to create a GitHub account
